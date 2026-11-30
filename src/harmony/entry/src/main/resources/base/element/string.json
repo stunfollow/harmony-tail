@@ -1,0 +1,12 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "HarmonyTail — 自建 tailnet 客户端" },
+    { "name": "EntryAbility_desc", "value": "HarmonyTail" },
+    { "name": "EntryAbility_label", "value": "HarmonyTail" },
+    { "name": "vpn_reason", "value": "建立到自建 tailnet 的 VPN 连接" },
+    { "name": "card_display_name", "value": "HarmonyTail" },
+    { "name": "card_desc", "value": "状态与快捷开关" },
+    { "name": "card_small_display_name", "value": "HarmonyTail 小" },
+    { "name": "card_small_desc", "value": "紧凑状态、设备延时与快捷开关" }
+  ]
+}

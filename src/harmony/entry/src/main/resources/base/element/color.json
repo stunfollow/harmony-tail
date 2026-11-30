@@ -1,0 +1,15 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#FFFFFF" },
+    { "name": "card_bg", "value": "#FFFFFF" },
+    { "name": "card_text", "value": "#1C1C1E" },
+    { "name": "card_sub", "value": "#8A8A8E" },
+    { "name": "card_btn_bg", "value": "#F2F2F7" },
+    { "name": "card_btn_text", "value": "#1C1C1E" },
+    { "name": "card_btn_bg_on", "value": "#1C1C1E" },
+    { "name": "card_btn_text_on", "value": "#FFFFFF" },
+    { "name": "state_ok", "value": "#34C759" },
+    { "name": "state_warn", "value": "#FF9F0A" },
+    { "name": "state_off", "value": "#FF3B30" }
+  ]
+}

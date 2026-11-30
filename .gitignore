@@ -1,0 +1,40 @@
+# 构建产物
+src/harmony/entry/build/
+src/harmony/build/
+src/harmony/.hvigor/
+src/harmony/.cxx/
+src/harmony/oh_modules/
+src/harmony/entry/oh_modules/
+src/harmony/entry/libs/
+publish/
+
+# 依赖与下载缓存（由 build.sh 重新拉取）
+third_party/
+tools/
+
+# 签名材料（自行放入本机证书，不入库）
+src/harmony/signature/
+
+# 二进制与签名材料
+*.hap
+*.so
+*.p12
+*.p7b
+*.csr
+*.cer
+*.pem
+
+# 本机配置
+local.properties
+local.properties.*
+
+# 系统文件
+.DS_Store
+**/.DS_Store
+
+# 开发过程文件
+/build/
+build.log
+PROGRESS.md
+.idea/
+src/harmony/.idea/

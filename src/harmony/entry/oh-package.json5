@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "鸿蒙 Tailscale 客户端主模块",
+  "main": "",
+  "author": "stunfollow",
+  "license": "BSD-3-Clause",
+  "dependencies": {
+    "libtailscale.so": "file:./src/main/cpp/types/libtailscale"
+  }
+}

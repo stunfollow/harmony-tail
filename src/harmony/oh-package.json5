@@ -1,0 +1,10 @@
+{
+  "modelVersion": "6.0.0",
+  "name": "harmony-tailscale",
+  "version": "0.1.0",
+  "description": "自建鸿蒙原生 Tailscale 客户端（可审计源码构建）",
+  "main": "",
+  "author": "stunfollow",
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
